@@ -1,0 +1,1 @@
+这是一个vue3.5+vite8+vant4+pinia+typescript+unocss+mock写的一个移动端项目
